@@ -1,0 +1,6 @@
+{
+  "name": "Chiang Mai Commercial Tech 3D Map",
+  "description": "Interactive Low-Poly 3D Campus Map of Chiang Mai Commercial Technological College (สถาบันเทคโนโลยีพณิชยการเชียงใหม่) with Day/Night lighting, Thai labels, and smooth 360 camera navigation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
